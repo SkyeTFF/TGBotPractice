@@ -1,0 +1,6 @@
+python-telegram-bot
+yandex-cloud
+selenium
+sqlalchemy
+psycopg2-binary
+python-dotenv

@@ -1,0 +1,42 @@
+# === Файлы конфигурации и секреты (КРИТИЧЕСКИ ВАЖНО) ===
+.env
+*.env
+.env.*
+secrets.json
+
+# === Виртуальное окружение Python ===
+.venv/
+venv/
+ENV/
+env/
+dist/
+build/
+*.egg-info/
+
+# === Кэш Python и компилированные файлы ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# === Системные файлы операционных систем ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Локальные базы данных и логи (если появятся при тестах) ===
+*.db
+*.sqlite3
+*.log
+/parser/downloads/      # Игнорируем локально скачанную парсером документацию (если нужно)
+
+# === Настройки сред разработки (IDE) ===
+.idea/                  # Для PyCharm
+.vscode/                # Для VS Code
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
