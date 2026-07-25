@@ -1,6 +1,11 @@
 python-telegram-bot
-yandex-cloud
-selenium
-sqlalchemy
-psycopg2-binary
-python-dotenv
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+httpx>=0.24.0
+selenium>=4.10.0
+webdriver-manager>=4.0.0
+beautifulsoup4>=4.12.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+langchain-text-splitters>=0.0.1

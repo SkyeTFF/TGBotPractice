@@ -3,6 +3,9 @@
 *.env
 .env.*
 secrets.json
+parser/downloads/
+*.index
+*.pkl
 
 # === Виртуальное окружение Python ===
 .venv/
